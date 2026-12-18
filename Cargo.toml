@@ -1,0 +1,18 @@
+[package]
+name = "ara2007"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 2007 Autopilot Decision Notebook — local-first, trilingual EN/PT/ES, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara2007"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara2007"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
