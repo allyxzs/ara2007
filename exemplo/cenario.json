@@ -1,0 +1,8 @@
+{
+  "speed_kmh": 60,
+  "gap_m": 45,
+  "reaction_s": 0.8,
+  "friction": 0.7,
+  "visibility_m": 120,
+  "level": 2
+}
